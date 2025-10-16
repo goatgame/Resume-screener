@@ -1,0 +1,9 @@
+Conduct research on the latest AI/ML techniques and methodologies.
+5-10 years of experience 
+Experience with RAG, LLM'S, NLP, Python, Chatbot, Gen Ai is a must.
+Analyze and interpret complex datasets to extract meaningful insights.
+Collaborate with cross-functional teams to identify and prioritize AI/ML use cases.
+Lead a team which helps build, train, optimize and fine-tune existing AI models to improve their performance.
+Lead a team which ensures the scalability and reliability of AI/ML solutions.
+Stay up to date with the latest advancements in AI/ML technologies and tools.
+Should be able to own the AI/ML product end to end.

@@ -1,0 +1,19 @@
+John Doe
+Email: john.doe@example.com | Phone: +91 9876543210 | Location: New Delhi, India
+Professional Summary
+Data Analyst with 3+ years of experience in data cleaning, visualization, and statistical modeling. Proficient in Python, SQL, and Power BI with a proven track record of driving insights that improve business decision-making.
+Skills
+• Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+• SQL, MySQL, PostgreSQL
+• Power BI, Excel
+• Data Cleaning, Data Visualization, Machine Learning
+Experience
+Data Analyst | ABC Corp | Jan 2021 – Present
+- Developed automated dashboards in Power BI improving reporting speed by 30%
+- Conducted customer churn analysis using logistic regression achieving 85% accuracy
+- Wrote optimized SQL queries to analyze large datasets and reduce query time by 20%
+Data Analyst Intern | XYZ Ltd | Jun 2020 – Dec 2020
+- Assisted in ETL process automation reducing manual effort by 40%
+- Conducted sales trend analysis and presented actionable insights to management
+Education
+B.Sc. in Statistics | University of Delhi | 2019
